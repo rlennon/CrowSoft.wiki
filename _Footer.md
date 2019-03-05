@@ -1,5 +1,5 @@
 ## # Useful Links:
-### JIRA
+### Jira
 https://studentjira.lyit.ie/projects/CSOFT/issues/CSOFT-2
 ### Git
 https://git-scm.com/docs   
