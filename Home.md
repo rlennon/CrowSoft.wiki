@@ -4,4 +4,12 @@
 Online Business Intelligence to analyze building suitability and running costs.
 
 ### Technologies:
-To be determined.
+### Application 
+C#, Log4net, Nunit, Selenium
+
+### Continuous Delivery Tools:
+Jenkins, Ansible, Artifactory jfrog 
+
+### Code Repository:
+Github
+
